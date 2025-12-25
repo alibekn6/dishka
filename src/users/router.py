@@ -101,21 +101,3 @@ async def delete_user(
 ) -> None:
     """Delete a user."""
     await service.delete_user(user_id)
-
-
-# Option 2: Without DishkaRoute, use @inject decorator
-# This is useful for routers where you don't want to change route_class
-"""
-from dishka.integrations.fastapi import inject
-
-router = APIRouter(prefix="/users", tags=["users"])
-
-@router.get("/")
-@inject  # Add this decorator when not using DishkaRoute
-async def get_users(
-    skip: int = 0,
-    limit: int = 100,
-    service: FromDishka[UserService] = None,
-):
-    return await service.get_users(skip=skip, limit=limit)
-"""

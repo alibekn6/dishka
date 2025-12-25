@@ -43,7 +43,7 @@ async def get_db():
             await session.close()
 
 
-async def get_session() -> AsyncSession:
+def get_session() -> AsyncSession:
     return AsyncSessionLocal()
 
 

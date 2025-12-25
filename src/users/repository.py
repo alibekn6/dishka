@@ -1,14 +1,3 @@
-"""
-User Repository - Data access layer.
-
-In clean architecture:
-Repository -> handles DB operations
-Service -> handles business logic
-Router -> handles HTTP requests
-
-With Dishka, each layer gets dependencies injected automatically.
-"""
-
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
